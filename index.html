@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>We are here</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css" rel="stylesheet">
+   <!-- Link your external CSS file here -->
+  <style>
+    /* CSS styles */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+:root {
+  --primary-color: #e1bb11;
+  --primary-color-dark: #000000;
+  --primary-color-light: #e9f7f7;
+  --secondary-color: #7e5a01;
+  --text-dark: #333333;
+  --text-light: #767268;
+  --white: #ffffff;
+  --max-width: 1200px;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.section__container {
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 5rem 1rem;
+}
+
+.section__header {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.btn {
+  padding: 0.75rem 2rem;
+  outline: none;
+  border: none;
+  font-size: 1rem;
+  white-space: nowrap;
+  color: var(--white);
+  background-color: var(--secondary-color);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+img {
+  width: 100%;
+  display: flex;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+header {
+  background-image: url("images/logo.jpg");
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  animation: change 25s infinite ease-in-out;
+  
+}
+
+.nav__container {
+  background-color: #d3d3d3;
+  padding: 1rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav__logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.nav__logo span {
+  color: var(--secondary-color);
+}
+.nav__links-container {
+   
+  padding: 1rem; 
+  border-radius: 5px; 
+}
+.nav__links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.link a {
+  padding: 0.5rem;
+  color:var(--max-width);
+}
+.link a:hover {
+  color: var(--secondary-color); /* Change link color on hover */
+}
+
+.header__container {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  gap: 7rem;
+}
+
+.header__container h1 {
+  margin-bottom: 1rem;
+  max-width: 800px;
+  font-size: 3.5rem;
+  line-height: 7rem;
+  color: var(--white);
+}
+
+.header__container p {
+  margin-bottom: 4rem;
+  max-width: 600px;
+  color: var(--primary-color-light);
+}
+
+.header__form {
+  width: 70%;
+  max-width: 350px;
+}
+
+.header__form h4 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.about__container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.about__content p {
+  margin-bottom: 1rem;
+  color: var(--text-light);
+}
+
+.about__image img {
+  max-width: 400px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+.why__container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  align-items: center;
+}
+
+.why__image img {
+  max-width: 400px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+.why__content p {
+  color: var(--text-light);
+}
+
+.why__grid {
+  margin-top: 4rem;
+  display: grid;
+  grid-template-columns: 80px auto;
+  gap: 2rem;
+}
+
+.why__grid span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  border-radius: 10px;
+  box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.why__grid h4 {
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.why__grid p {
+  color: var(--text-light);
+}
+
+.footer {
+  background-color: var(--primary-color-light);
+}
+
+.footer__container {
+  display: grid;
+  grid-template-columns: 400px repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.footer__col h3 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.footer__col h3 span {
+  color: var(--secondary-color);
+}
+
+.footer__col h4 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.footer__col p {
+  margin-bottom: 1rem;
+  color: var(--text-dark);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer__col p:hover {
+  color: var(--primary-color);
+}
+
+.footer__col i {
+  color: var(--primary-color);
+}
+
+.footer__bar {
+  background-color: var(--primary-color);
+}
+
+.footer_bar_content {
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footer_bar_content p {
+  font-size: 0.8rem;
+  color: var(--white);
+}
+
+.footer__socials {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1rem;
+  color: var(--white);
+  cursor: pointer;
+}
+
+.header__background {
+  position: relative;
+  overflow: hidden;
+}
+
+.header__image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: opacity 0.5s ease-in-out;
+}
+@keyframes change{
+    0%
+    {
+        background-image: url(images/img4.webp);
+    }
+    20%
+    {
+        background-image: url(images/img3.webp);
+    }
+    40%
+    {
+        background-image: url(images/img3.avif);
+    }
+    60%
+    {
+        background-image: url(images/img2.avif);
+    }
+    80%
+    {
+        background-image: url(images/img5.avif);
+    }
+    100%
+    {
+        background-image: url(images/logo.jpg);
+    }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav__container">
+      <div class="nav__logo">WAH<span>We Are Here</span></div>
+      <div class="nav__links-container">
+      <ul class="nav__links">
+        <li class="link"><a href="#about-us">About Us</a></li>
+        <li class="link"><a href="#why-choose-us">Why Choose Us</a></li>
+        <li class="link"><a href="#Contact">Contact Us</a></li>
+        <li class="link"><a href="loginreg.jsp">Login/Sign up</a></li>
+        <li class="link"><a href="#">Home</a></li>
+      </ul>
+      </div>
+    </nav>
+    <div class="section__container header__container">
+      <div class="header__content">
+        <h1 style="color:#000000">Welcome to WAH</h1>
+        <p style="color:#000000">"Empowering health, one click at a time. Together, we're making a difference in every heartbeat."</p>
+      </div>
+      <div class="header__background">
+        <div class="header__image" id="headerImage"></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="about-us" class="section__container about__container">
+    <div class="about__content">
+      <h2 class="section__header">About Us</h2>
+      <p>In a world where access to healthcare and lifesaving resources is paramount, we at WAH (We Are Here) are committed to bridging the gap between individuals and the services they need. Through our user-friendly online platform, we strive to provide a seamless experience for browsing, selecting, and purchasing essential medications and healthcare products. Our dedication extends beyond mere transactions; we aim to empower our customers by offering personalized support, ensuring prescription verification when necessary, and facilitating transparent communication every step of the way.</p>
+      <p>At WAH, we believe in the power of community and collective action. In addition to serving individual customers, we provide a platform for blood donors and blood banks to connect, enabling life-saving donations to reach those in need efficiently. By fostering collaboration and leveraging technology, we aim to create a healthier, more connected world where everyone has access to the care they deserve.</p>
+    </div>
+    <div class="about__image">
+      <img src="https://www.arrivaldesign.co.uk/perch/resources/blog-about-us-page-1-w930.jpg" alt="about">
+    </div>
+  </section>
+
+  <section id="why-choose-us" class="section__container why__container">
+    <div class="why__image">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0nonyCaQ5LaJRuh9Ajg1WNy6ONjTP1dh3paiijJAiGQ&s" alt="why choose us">
+    </div>
+    <div class="why__content">
+      <h2 class="section__header">Why Choose Us</h2>
+      <p>With a steadfast commitment to your well-being, our team of highly trained healthcare professionals ensures that you receive nothing short of exceptional patient experiences.</p>
+      <div class="why__grid">
+        <span><i class="ri-hand-heart-line"></i></span>
+        <div>
+          <h4>Medical Platform</h4>
+          <p>Revolutionizing healthcare delivery through innovation and compassion.</p>
+        </div>
+        <span><i class="ri-first-aid-kit-line"></i></span>
+        <div>
+          <h4>Blood Donation Platform</h4>
+          <p>Facilitating blood donation and improving accessibility.</p>
+        </div>
+        <span><i class="ri-hospital-line"></i></span>
+        <div>
+          <h4>College Medical Camp Management</h4>
+          <p>Efficiently managing medical camps in educational institutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="section__container footer__container">
+      <div class="footer__col">
+        <h3>WAH<span>We Are Here</span></h3>
+        <p>We are honored to be a part of your healthcare journey and committed to delivering compassionate, personalized, and top-notch care every step of the way.</p>
+        <p>Trust us with your health, and let us work together to achieve the best possible outcomes for you and your loved ones.</p>
+      </div>
+      <div class="footer__col" id="Contact">
+        <h4>Contact Us</h4>
+        <p><i class="ri-map-pin-2-fill"></i> Amrita Chennai</p>
+        <p><i class="ri-mail-fill"></i> wah@gmail.com</p>
+        <p><i class="ri-phone-fill"></i> (+91) 8919876364</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // JavaScript code
+    function toggleMenu() {
+    var navLinks = document.querySelector('.nav__links');
+    navLinks.classList.toggle('show-menu');
+  }
+
+  </script>
+</body>
+</html>

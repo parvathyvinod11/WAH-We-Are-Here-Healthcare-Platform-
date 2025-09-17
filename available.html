@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image and Information Container</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background-color: gray;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: 20px auto;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.container h2 {
+  color: #333;
+}
+
+.container h3 {
+  color: #666;
+}
+
+.container p {
+  color: #888;
+}
+
+.information {
+  margin-top: 20px;
+}
+
+.button-container {
+  margin-bottom: 20px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 20px;
+  margin-right: 10px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+</style>
+</head>
+<body>
+
+<div class="button-container">
+  <button class="button" onclick="history.back()">Back</button>
+  <a href="welcome.jsp" class="button">Home</a>
+</div>
+
+<div class="container">
+  <h2>Balaji Medical Agency</h2>
+  <div class="information">
+    <h3>Address</h3>
+    <p>D.no: 29-19-14, Dornakal Road, Suryarao Pet,<br> Vijayawada - 520002 (Beside Satish Gast)</p>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Venkata Maruti Medical Agency</h2>
+  <div class="information">
+    <h3>Address</h3>
+    <p>Shop No. 9, 11-46, Cloth Bazaar, Kothapeta,<br> Guntur, Andhra Pradesh 522001</p>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Sree Harsha Vardhan Medical Agency</h2>
+  <div class="information">
+    <h3>Address</h3>
+    <p>Tenali Rd, Mangalagiri, Andhra Pradesh 522503</p>
+  </div>
+</div>
+
+</body>
+</html>

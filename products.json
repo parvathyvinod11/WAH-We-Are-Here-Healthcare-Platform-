@@ -1,0 +1,84 @@
+[
+    {
+    "id":1,
+    "name":"CERELYN",
+    "price":"Rs 419",
+    "image":"images/cerelyn.jpeg"
+
+},
+{
+    "id":2,
+    "name":"CITILYN PLUS",
+    "price":"Rs 699",
+    "image":"images/citilyn.jpeg"
+
+},
+{
+    "id":3,
+    "name":"CITICOLYN INJECTION",
+    "price":"Rs 499",
+    "image":"images/citilyn injection.jpeg"
+
+},
+{
+    "id":4,
+    "name":"GABALYN NT",
+    "price":"Rs 230",
+    "image":"images/gabyln.jpeg"
+
+},
+{
+    "id":5,
+    "name":"HAPPYCORT 6",
+    "price":"Rs 159",
+    "image":"images/happycort.jpeg"
+
+},
+{
+    "id":6,
+    "name":"HOMILYN",
+    "price":"Rs 159",
+    "image":"images/homilyn.jpeg"
+
+},
+{
+    "id":7,
+    "name":"MARIJOINT- C2",
+    "price":"Rs 469",
+    "image":"images/marijoint.jpeg"
+
+},
+{
+    "id":8,
+    "name":"MARIQ 10",
+    "price":"Rs 599",
+    "image":"images/mariq.jpeg"
+
+},
+{
+    "id":9,
+    "name":"PANTOLYN DSR",
+    "price":"Rs 139",
+    "image":"images/pantolyn.jpeg"
+
+},
+{
+    "id":10,
+    "name":"PEGABALYN NT",
+    "price":"Rs 159",
+    "image":"images/pegabalyn.jpeg"
+
+},{
+    "id":11,
+    "name":"PIRILYN VIAL",
+    "price":"Rs 549",
+    "image":"images/pirilyn.jpeg"
+
+},{
+    "id":12,
+    "name":"VITAMARILYN",
+    "price":"Rs 239",
+    "image":"images/vitamarlyn.jpeg"
+
+}
+]
